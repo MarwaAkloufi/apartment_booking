@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "528906723116",
+    "project_id": "apartmentbookingclean",
+    "storage_bucket": "apartmentbookingclean.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:528906723116:android:5398e4156af668d1d05689",
+        "android_client_info": {
+          "package_name": "com.example.apartment_booking_application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdc3VH1cDjBEm7yAmON7AU9uAoRRfNOug"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
